@@ -6,8 +6,9 @@
   [*Agentic RAG AI Chatbot for Enterprise Ad Support*],
   "Dec 2025 – Present",
 )
-- Engineered an *Autonomous Agent Loop* system that dynamically navigates through FAQ, Notices, and Page Routes to resolve complex advertiser inquiries, reducing manual CS tickets by *30%*.
-- Designed a multi-layered *AI Safety Architecture*, including a *Surge Topic Layer* for real-time issue detection and *Input/Output Guardrails* to ensure response determinism and prevent hallucinations.
-- Integrated *Real-time Data Tooling* that allows the agent to execute secure API calls to internal databases, enabling advertisers to query live performance metrics directly through the chat interface.
-- Implemented a *Systematic Prompt Engineering* framework and a comprehensive *Observability Pipeline* for logging and user feedback loops to continuously iterate on RAG retrieval accuracy.
-- Developed a *Hybrid Routing Logic* that classifies intent to trigger either standard RAG or Tool-augmented generation, optimizing token consumption and response latency.
+- Engineered a *Hybrid Search RAG Pipeline* combining dense vector and sparse lexical retrieval across FAQs, notices, and page routes to maximize retrieval precision for domain-specific queries.
+- Built a *Decision API-based Input/Output Guardrail* system to enforce policy compliance, filter unsafe inputs, and prevent hallucinations.
+- Constructed a curated *Golden Evaluation Dataset* and benchmark suite to power an automated *Meta-Harness Optimization Pipeline* for continuous regression testing and agent iteration.
+- Discovered and integrated *real-time ad data tools* alongside *Prompt & Skill Optimization*, enabling automated campaign diagnostics and actionable performance recommendations.
+- Architected an *Intent-Routed Multi-Agent Environment* dispatching queries to specialized sub-agents by inquiry type, optimizing reasoning accuracy, latency, and token efficiency.
+- Implemented an end-to-end *LLM Observability Pipeline* with structured trace logging, latency/token telemetry, and user feedback loops to continuously improve retrieval and response quality.

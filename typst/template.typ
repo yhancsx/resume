@@ -13,7 +13,7 @@
     size: 10.5pt,
     fill: rgb("#000000"),
   )
-  set par(justify: false, leading: 0.8em, spacing: 0.85em)
+  set par(justify: false, leading: 0.65em, spacing: 0.75em)
   set list(
     indent: 0.25in,
     body-indent: 0.45em,
@@ -24,7 +24,7 @@
   show list: set text(size: 9.5pt)
 
   show heading.where(level: 1): it => {
-    block(above: 16pt, below: 8pt, sticky: true)[
+    block(above: 14pt, below: 7pt, sticky: true)[
       #stack(
         dir: ttb,
         spacing: 3pt,
@@ -37,7 +37,7 @@
   align(center)[
     #stack(
       dir: ttb,
-      spacing: 6pt,
+      spacing: 10pt,
       text(size: 22pt, weight: "bold")[#smallcaps(name)],
       text(size: 9.5pt)[
         #contacts.join([ #h(3pt) | #h(3pt) ])
@@ -50,7 +50,7 @@
 }
 
 #let resume-subheading(title, location, subtitle, period) = {
-  block(breakable: false, above: 11pt, below: 6pt)[
+  block(breakable: false, above: 8pt, below: 7pt)[
     #pad(left: 0.12in)[
       #grid(
         columns: (1fr, auto),
@@ -65,7 +65,7 @@
 }
 
 #let resume-sub-subheading(subtitle, period) = {
-  block(breakable: false, above: 4pt, below: 6pt)[
+  block(breakable: false, above: 4pt, below: 7pt)[
     #pad(left: 0.12in)[
       #grid(
         columns: (1fr, auto),
@@ -78,7 +78,7 @@
 }
 
 #let project-heading(title, period) = {
-  block(breakable: false, above: 11pt, below: 6pt)[
+  block(breakable: false, above: 8pt, below: 7pt)[
     #pad(left: 0.12in)[
       #grid(
         columns: (1fr, auto),
