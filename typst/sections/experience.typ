@@ -9,8 +9,8 @@
   "Jan 2021 – Present",
 )
 - Architected and migrated the *Naver Ad CMS* to a modern Micro-frontend architecture, achieving a *70% reduction in Time-to-Interactive (TTI)* and optimizing cumulative layout shift.
-- Developed a *Global Creative Center* utilizing AI-driven image/text generation, increasing advertiser content throughput by *50%*.
 - Engineered a *Stateful Agentic AI Chatbot* utilizing *RAG (Retrieval-Augmented Generation)* for enterprise CS, leveraging multi-step reasoning to automate *30% of complex inquiries* previously requiring human intervention.
+- Introduced an end-to-end *ad performance analysis, diagnosis, and recommendation flow* within the Agentic AI Chatbot, improving *response time and overall performance by 40%* through *harness optimization*.
 - Built an *AI-driven Developer Platform* integrating automated code review and CI/CD orchestration via custom AI agents, reducing deployment lead time by streamlining the PR-to-Ship cycle.
 
 #resume-subheading(
