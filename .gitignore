@@ -1,0 +1,5 @@
+# Compiled PDFs (uncomment if you do not want to track PDFs in git)
+# *.pdf
+
+# macOS
+.DS_Store

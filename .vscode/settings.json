@@ -1,0 +1,9 @@
+{
+  "[typst]": {
+    "editor.defaultFormatter": "myriad-dreamin.tinymist"
+  },
+  "tinymist.preview.refresh": "onType",
+  "tinymist.preview.scrollSync": "onSelectionChangeByMouse",
+  "tinymist.systemFonts": true,
+  "files.trimTrailingWhitespace": true
+}
